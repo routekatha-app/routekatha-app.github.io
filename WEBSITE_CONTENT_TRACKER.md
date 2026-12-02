@@ -39,3 +39,10 @@ have touched or resolved.
   match actual handleUserDeletion behavior (logged as row A3 above).
   Terms-of-use.html Section 8 updated for Pro-tier "Coming Soon" consistency
   with Entry 303's in-app decision, and Last updated bumped to July 2026.
+- **2026-12-02 (PL Chat 23, decisions_v2 Entry 613):** privacy-policy.html Section 6
+  "Right to withdraw consent" and account-deletion.html "stop syncing" paragraph:
+  private backup now stays until "Erase my cloud backup" or account deletion, and
+  turning consent back on backs up everything saved while it was off, privately.
+  account-deletion.html now names Settings > Privacy > Cloud backup & community
+  (there is no "Data Backup" section). Both pages' Last updated bumped to
+  2 December 2026. Rows A1-A3 and B untouched. Publish with REL-4 (Rule 50).
